@@ -1,6 +1,6 @@
 
 
-- Wu, Mianzhi, Yongxiang Zhang, Jing Ding, Xing Cao, and Xiangtong Meng. [Girls Help Girls: The Gender Preference of FOF Managers.](https://www.springerprofessional.de/en/girls-help-girls-the-gender-preference-of-fof-managers/51848386) <strong>Journal of Business Ethics<strong> (2025), forthcoming.
+- Wu, Mianzhi, Yongxiang Zhang, Jing Ding, Xing Cao, and Xiangtong Meng. [Girls Help Girls: The Gender Preference of FOF Managers.](https://www.springerprofessional.de/en/girls-help-girls-the-gender-preference-of-fof-managers/51848386) <strong>Journal of Business Ethics</strong> (2025), forthcoming.
 
 - Ding, Jing, Lei Jiang, Lucy Msall, and Mathew J. Notowidigdo. [Consumer-financed fiscal stimulus: evidence from digital coupons in China.](https://www.nber.org/papers/w32376) <strong>American Economic Review: Insights</strong> (2025),7(3), pp.411-427.
 
